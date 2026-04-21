@@ -1,1 +1,1 @@
-json.extract! @event, :id, :name, :date, :capacity
+json.partial! "events/event", event: @event
