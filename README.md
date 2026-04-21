@@ -1,24 +1,50 @@
-# README
+# Event Booking API
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Events management and booking system built with Rails API.
 
-Things you may want to cover:
+## Features
 
-* Ruby version
+- **Events Management**: Create and manage events with capacity tracking
+- **Booking System**: Book tickets for events with race condition prevention
+- **RESTful API**: Full REST API for events and bookings
+- **PostgreSQL**: Production-ready database
 
-* System dependencies
+## Requirements
 
-* Configuration
+- Ruby 3.2.9
+- PostgreSQL
+- Bundler
 
-* Database creation
+## Setup
 
-* Database initialization
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd event-app
+   ```
 
-* How to run the test suite
+2. Install dependencies:
+   ```bash
+   bundle install
+   ```
 
-* Services (job queues, cache servers, search engines, etc.)
+3. Create and setup database:
+   ```bash
+   rails db:create
+   rails db:migrate
+   ```
 
-* Deployment instructions
+4. Start the server:
+   ```bash
+   rails server
+   ```
 
-* ...
+The API will be available at `http://localhost:3000`
+
+## Running Tests
+
+Run the test suite:
+
+```bash
+rails test
+```
