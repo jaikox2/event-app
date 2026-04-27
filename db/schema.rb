@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.1].define(version: 2026_04_21_155537) do
+ActiveRecord::Schema[7.1].define(version: 2026_04_27_075501) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "plpgsql"
 
@@ -29,6 +29,17 @@ ActiveRecord::Schema[7.1].define(version: 2026_04_21_155537) do
     t.integer "capacity"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+  end
+
+  create_table "tickets", force: :cascade do |t|
+    t.bigint "booking_id", null: false
+    t.bigint "event_id", null: false
+    t.string "barcode", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.datetime "check_in_timestamp", precision: nil
+    t.index ["booking_id"], name: "index_tickets_on_booking_id"
+    t.index ["event_id"], name: "index_tickets_on_event_id"
   end
 
 end

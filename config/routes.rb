@@ -1,4 +1,9 @@
 Rails.application.routes.draw do
+  resources :tickets do
+    member do
+      post "check_in"
+    end
+  end
 
   resources :events do
     resources :bookings, only: %i[ create ]
